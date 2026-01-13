@@ -38,3 +38,5 @@ GitHub: https://github.com/Shreyashsalve/
 LinkedIn: https://www.linkedin.com/in/shreyashns/
 
 Screenshots / Demo
+![Preview Image](client/public/preview.png)
+
