@@ -39,4 +39,7 @@ LinkedIn: https://www.linkedin.com/in/shreyashns/
 
 Screenshots / Demo
 ![Preview Image](client/public/preview.png)
+![Preview Image1](client/public/preview1.png)
+![Preview Image2](client/public/preview2.png)
+
 
